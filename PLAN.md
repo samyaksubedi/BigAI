@@ -18,7 +18,7 @@ Last updated: 2026-11-29
 | About & Leadership page preview | ✅ Done (placeholder people) |
 | Booking (Cal.com, built into page) | ✅ Working on demo event; needs BigAI's Cal.com links |
 | Favicon + app icons | ✅ Done (interim mark, see logo TODO) |
-| Link previews (OG images) | ✅ Done for Home + About |
+| Link previews (OG images) | ✅ Done for Home + About + Mobile preview (pointing at Vercel URL) |
 | Mobile responsive | ✅ Checked at 360 / 390 / 430 px |
 | Production build (Astro) | ⏳ Not started, waiting on client inputs below |
 
@@ -94,6 +94,7 @@ Last updated: 2026-11-29
 
 ### Phase 3: Launch & after
 - [ ] Deploy to Cloudflare Pages or Vercel (free tier is enough)
+- [ ] Switch `canonical`, `og:url`, `og:image`, `twitter:image` from `bigai-taupe.vercel.app` to the final domain (currently set to the Vercel preview so shared links show cards)
 - [ ] Test link previews: LinkedIn Post Inspector, Facebook Sharing Debugger, WhatsApp
 - [ ] Submit sitemap in Search Console; request indexing of key pages
 - [ ] Remove the "Preview · placeholders" notice on About
