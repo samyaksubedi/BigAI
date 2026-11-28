@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BigAI | Enterprise AI & Software Company in Nepal</title>
+<meta name="description" content="BigAI builds AI workflows, secure EdTech platforms (Pteho, Videoho) and cloud and data systems from Kupondole, Lalitpur, Nepal.">
+<link rel="canonical" href="https://www.bigaisystem.in/">
+<meta name="theme-color" content="#071426">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BigAI | Enterprise AI & Software, built in Nepal">
+<meta property="og:url" content="https://www.bigaisystem.in/">
+<meta property="og:image" content="https://www.bigaisystem.in/assets/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"BigAI Pvt. Ltd.","url":"https://www.bigaisystem.in/","logo":"https://www.bigaisystem.in/assets/icons/icon-512.png","address":{"@type":"PostalAddress","streetAddress":"Kupondole","addressLocality":"Lalitpur","addressCountry":"NP"},"sameAs":["https://www.linkedin.com/company/big-ai-system-pvt-ltd/"]}
+</script>
+<style>
+:root{
+  --bg:#071426; --bg-2:#0A1A2F; --line:#1B2E47; --line-2:#24395A; --text:#EEF2F7; --text-2:#A9B6C6; --text-3:#7286A0;
+  --orange:#FB7B48; --cyan:#4CC9F2; --green:#5BD69A;
+  --sans:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace; --w:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+.wrap{width:min(var(--w),100% - 48px);margin-inline:auto;position:relative}
+.mono{font:500 12px/1.2 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--text-3)}
+/* vertical guide lines that run the length of the page */
+.guides{position:fixed;inset:0;pointer-events:none;z-index:0}
+.guides .wrap{height:100%;border-inline:1px solid var(--line)}
+main,header,footer{position:relative;z-index:1}
+
+header{border-bottom:1px solid var(--line);background:rgba(7,20,38,.85);backdrop-filter:blur(12px);position:sticky;top:0;z-index:10}
+.nav{display:flex;align-items:center;height:64px;gap:36px;padding-inline:24px}
+.brand{display:flex;align-items:center;gap:10px;font:600 19px/1 var(--sans);letter-spacing:-.02em}
+.brand .b{color:var(--orange)}.brand .a{color:var(--cyan)}
+.nav ul{display:flex;gap:28px;list-style:none;font-size:14px;color:var(--text-2)}
+.nav ul a:hover{color:var(--text)}
+.nav .right{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 18px;font:500 14px/1 var(--sans);border-radius:4px;transition:background .2s,border-color .2s}
+.btn-o{background:var(--orange);color:#1A0B03}.btn-o:hover{background:#FF946A}
+.btn-g{border:1px solid var(--line-2);color:var(--text)}.btn-g:hover{border-color:var(--text-2)}
+
+/* hero */
+.hero{border-bottom:1px solid var(--line)}
+.hero-top{padding:96px 24px 64px;display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:end}
+.hero h1{font:500 clamp(42px,6vw,82px)/1 var(--sans);letter-spacing:-.04em;max-width:13ch}
+.hero h1 span{color:var(--text-3)}
+.hero .side p{color:var(--text-2);font-size:17px}
+.hero .side .actions{display:flex;gap:10px;margin-top:28px;flex-wrap:wrap}
+.hero-meta{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.hero-meta div{padding:18px 24px;border-right:1px solid var(--line)}
+.hero-meta div:last-child{border-right:0}
+.hero-meta b{display:block;font:500 15px/1.3 var(--sans);margin-top:6px;color:var(--text)}
+
+/* console visual */
+.console{margin:0 24px 0;border-inline:1px solid var(--line);background:var(--bg-2)}
+.console-bar{display:flex;align-items:center;gap:16px;padding:12px 18px;border-bottom:1px solid var(--line)}
+.console-bar .dots{display:flex;gap:6px}.console-bar .dots i{width:9px;height:9px;border-radius:50%;background:var(--line-2)}
+.console-body{display:grid;grid-template-columns:240px 1fr 300px;min-height:300px}
+.console-body>div{padding:20px;border-right:1px solid var(--line)}
+.console-body>div:last-child{border-right:0}
+.src li{list-style:none;display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed var(--line);font:400 13px/1.3 var(--mono);color:var(--text-2)}
+.src li span{color:var(--green)}
+.chat .q{font-size:15px;color:var(--text);padding:12px 14px;border:1px solid var(--line-2);border-radius:6px;margin:14px 0 18px;max-width:440px}
+.chat .a{font-size:15px;color:var(--text-2);max-width:520px}
+.chat .a mark{background:none;color:var(--orange);font-family:var(--mono);font-size:12px;vertical-align:super}
+.review{display:flex;flex-direction:column;gap:12px}
+.review .card{border:1px solid rgba(251,123,72,.4);background:rgba(251,123,72,.06);border-radius:6px;padding:14px}
+.review .card p{font-size:13.5px;color:var(--text-2);margin-top:6px}
+.review .btns{display:flex;gap:8px;margin-top:12px}
+.review .btns span{font:500 12px/1 var(--sans);padding:8px 12px;border-radius:4px;border:1px solid var(--line-2)}
+.review .btns span:first-child{background:var(--text);color:var(--bg);border-color:var(--text)}
+
+/* sections */
+section{border-bottom:1px solid var(--line)}
+.sec{display:grid;grid-template-columns:300px 1fr}
+.sec>.label{padding:48px 24px;border-right:1px solid var(--line)}
+.sec>.label .idx{font:500 13px/1 var(--mono);color:var(--orange)}
+.sec>.label h2{font:500 28px/1.15 var(--sans);letter-spacing:-.02em;margin-top:16px}
+.sec>.label p{color:var(--text-2);margin-top:14px;font-size:15px}
+.sec>.body{padding:0}
+
+/* capability table */
+.cap{display:grid;grid-template-columns:repeat(2,1fr)}
+.cap article{padding:40px 32px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);transition:background .2s}
+.cap article:nth-child(2n){border-right:0}
+.cap article:nth-last-child(-n+2){border-bottom:0}
+.cap article:hover{background:var(--bg-2)}
+.cap h3{font:500 21px/1.25 var(--sans);letter-spacing:-.01em;margin:14px 0 10px}
+.cap p{color:var(--text-2);font-size:15px}
+.cap .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:18px}
+.cap .chips span{font:400 12px/1 var(--mono);color:var(--text-2);padding:6px 9px;border:1px solid var(--line-2);border-radius:3px}
+
+/* product index */
+.pidx{width:100%;border-collapse:collapse}
+.pidx tr{border-bottom:1px solid var(--line);transition:background .2s}
+.pidx tr:last-child{border-bottom:0}
+.pidx tr:hover{background:var(--bg-2)}
+.pidx td{padding:28px 24px;vertical-align:top}
+.pidx td:first-child{width:220px}
+.pidx h3{font:500 26px/1 var(--sans);letter-spacing:-.02em}
+.pidx .cat{font:400 13px/1 var(--mono);color:var(--text-3);margin-top:10px}
+.pidx p{color:var(--text-2);font-size:15px;max-width:40em}
+.pidx p b{color:var(--text);font-weight:500;display:block;margin-bottom:4px}
+.st{font:500 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.st.live{color:var(--green)}.st.dev{color:var(--orange)}.st.road{color:var(--text-3)}
+.pidx a{font-size:14px;color:var(--cyan);white-space:nowrap}
+.pidx a:hover{text-decoration:underline}
+
+/* process */
+.proc{display:grid;grid-template-columns:repeat(4,1fr)}
+.proc>div{padding:40px 24px;border-right:1px solid var(--line);position:relative}
+.proc>div:last-child{border-right:0}
+.proc .bar{height:3px;background:var(--line-2);margin-bottom:24px;position:relative;overflow:hidden}
+.proc .bar i{position:absolute;inset:0;background:var(--orange);transform-origin:left;transform:scaleX(var(--p))}
+.proc h3{font:500 20px/1.2 var(--sans);margin:10px 0 8px}
+.proc p{color:var(--text-2);font-size:15px}
+
+/* cta */
+.cta{padding:120px 24px;display:grid;grid-template-columns:1fr auto;gap:48px;align-items:end}
+.cta h2{font:500 clamp(40px,5.4vw,72px)/1.02 var(--sans);letter-spacing:-.04em;max-width:14ch}
+.cta h2 span{color:var(--orange)}
+footer{padding:48px 24px 28px;color:var(--text-2);font-size:14px}
+.fg{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:32px}
+footer ul{list-style:none;display:grid;gap:8px;margin-top:14px}
+footer a:hover{color:var(--text)}
+footer .legal{display:flex;justify-content:space-between;border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--text-3);font-size:13px}
+
+@media (max-width:980px){
+  .nav ul{display:none}
+  .hero-top{grid-template-columns:1fr}
+  .hero-meta{grid-template-columns:1fr 1fr}.hero-meta div:nth-child(2){border-right:0}.hero-meta div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .console-body{grid-template-columns:1fr}.console-body>div{border-right:0;border-bottom:1px solid var(--line)}
+  .sec{grid-template-columns:1fr}.sec>.label{border-right:0;border-bottom:1px solid var(--line)}
+  .cap{grid-template-columns:1fr}.cap article{border-right:0!important;border-bottom:1px solid var(--line)!important}
+  .pidx td{display:block;padding:12px 24px}.pidx td:first-child{padding-top:28px}.pidx td:last-child{padding-bottom:28px}
+  .proc{grid-template-columns:1fr 1fr}.proc>div:nth-child(2){border-right:0}
+  .cta{grid-template-columns:1fr}.fg{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){.nav .btn-g{display:none}.proc{grid-template-columns:1fr}.proc>div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<div class="guides" aria-hidden="true"><div class="wrap"></div></div>
+<header>
+  <nav class="wrap nav" aria-label="Primary">
+    <a href="/" class="brand" aria-label="BigAI home">
+      <svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9" fill="#1F6FD1"/><ellipse cx="13" cy="13" rx="12" ry="5" fill="none" stroke="#FB7B48" stroke-width="1.6" transform="rotate(-24 13 13)"/><circle cx="19.5" cy="7.5" r="2" fill="#fff"/></svg>
+      <span><span class="b">Big</span><span class="a">AI</span></span>
+    </a>
+    <ul><li><a href="#solutions">Solutions</a></li><li><a href="#products">Products</a></li><li><a href="#process">Process</a></li><li><a href="#">Insights</a></li><li><a href="#">About</a></li></ul>
+    <div class="right"><a href="#products" class="btn btn-g">Product demo</a><a href="#contact" class="btn btn-o">Talk to us</a></div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <h1>AI systems that run inside <span>real organisations.</span></h1>
+        <div class="side">
+          <p>BigAI is an AI and software company in Lalitpur, Nepal. We build enterprise AI workflows, secure learning platforms and the cloud and data systems behind them.</p>
+          <div class="actions"><a href="#contact" class="btn btn-o">Book a discovery call →</a><a href="#products" class="btn btn-g">Our products</a></div>
+        </div>
+      </div>
+
+      <figure class="console" aria-label="Example: AI knowledge assistant answering from company documents with human review">
+        <div class="console-bar"><span class="dots"><i></i><i></i><i></i></span><span class="mono">bigai / knowledge-assistant · ops team</span></div>
+        <div class="console-body">
+          <div><p class="mono">Sources</p><ul class="src"><li>HR_policy_2026.pdf <span>✓</span></li><li>Leave_rules.docx <span>✓</span></li><li>Branch_SOP_v4.pdf <span>✓</span></li><li>Circular_112.pdf <span>✓</span></li></ul></div>
+          <div class="chat"><p class="mono">Question</p><p class="q">How many days of festival leave do branch staff get during Dashain?</p><p class="a">Branch staff receive 7 days of festival leave, which may be combined with public holidays <mark>[1]</mark>. Requests over 10 days need regional manager approval <mark>[3]</mark>.</p></div>
+          <div class="review"><p class="mono">Human review</p><div class="card"><strong style="font-weight:500">Policy answer · low confidence on [3]</strong><p>Circular 112 may supersede the SOP. Confirm before sending to staff.</p><div class="btns"><span>Approve</span><span>Edit</span></div></div></div>
+        </div>
+      </figure>
+
+      <div class="hero-meta">
+        <div><span class="mono">Based in</span><b>Kupondole, Lalitpur</b></div>
+        <div><span class="mono">Live products</span><b>Pteho · Videoho</b></div>
+        <div><span class="mono">Practice areas</span><b>AI · EdTech · Cloud · Data</b></div>
+        <div><span class="mono">Engagement</span><b>Pilot-first, human-in-the-loop</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions"><div class="wrap sec">
+    <div class="label"><span class="idx">01</span><h2>What we build</h2><p>One team across AI, software and infrastructure, so nothing stalls at the handoff.</p></div>
+    <div class="body cap">
+      <article><span class="mono">Enterprise AI</span><h3>Workflows that remove repetitive work</h3><p>Document search, summarisation, assisted reporting and guided decisions, with people approving what matters.</p><div class="chips"><span>RAG search</span><span>Reporting</span><span>Approvals</span></div></article>
+      <article><span class="mono">EdTech</span><h3>Secure learning and assessment</h3><p>Protected video delivery, structured practice and clear feedback for institutes and course creators.</p><div class="chips"><span>Video LMS</span><span>Test prep</span><span>Assessment</span></div></article>
+      <article><span class="mono">Cloud &amp; software</span><h3>Applications built to be maintained</h3><p>Custom software and cloud infrastructure your team can own after handover.</p><div class="chips"><span>Web apps</span><span>APIs</span><span>Cloud</span></div></article>
+      <article><span class="mono">Data</span><h3>Operational data you can act on</h3><p>Pipelines and dashboards that turn scattered spreadsheets into decisions.</p><div class="chips"><span>Pipelines</span><span>Dashboards</span><span>Automation</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="products"><div class="wrap sec">
+    <div class="label"><span class="idx">02</span><h2>Products</h2><p>We ship our own software. Status is shown honestly.</p></div>
+    <div class="body">
+      <table class="pidx">
+        <tr><td><h3>Pteho</h3><p class="cat">PTE preparation</p></td><td><p><b>Know what to improve next.</b>PTE Academic &amp; Core practice across 20+ task types, mock tests, a mistake book and daily plans built around your target score.</p></td><td><span class="st live">Live</span></td><td><a href="https://pteho.com/">pteho.com ↗</a></td></tr>
+        <tr><td><h3>Videoho</h3><p class="cat">Secure video LMS</p></td><td><p><b>Your content. Your students. Your control.</b>Secure video learning with controlled access, engagement tools and analytics for coaching institutes.</p></td><td><span class="st live">Live</span></td><td><a href="#contact">Walkthrough →</a></td></tr>
+        <tr><td><h3>BigScore AI</h3><p class="cat">Assessment</p></td><td><p><b>Smarter assessment workflows.</b>Structured evaluation and review tools for educators and organisations.</p></td><td><span class="st dev">In development</span></td><td><a href="#contact">Ask →</a></td></tr>
+        <tr><td><h3>BigAI Agents</h3><p class="cat">Enterprise agents</p></td><td><p><b>AI that helps teams do the work.</b>Approved tasks, knowledge retrieval, reporting and human escalation. Seeking pilot partners.</p></td><td><span class="st road">Roadmap</span></td><td><a href="#contact">Pilot →</a></td></tr>
+      </table>
+    </div>
+  </div></section>
+
+  <section id="process"><div class="wrap sec">
+    <div class="label"><span class="idx">03</span><h2>How a project runs</h2><p>Validate small. Scale what's proven.</p></div>
+    <div class="body proc">
+      <div><div class="bar"><i style="--p:.25"></i></div><span class="mono">Week 1</span><h3>Discover</h3><p>Define the problem, constraints and the outcome that counts.</p></div>
+      <div><div class="bar"><i style="--p:.5"></i></div><span class="mono">Weeks 2–4</span><h3>Prototype</h3><p>Validate one workflow before a bigger build.</p></div>
+      <div><div class="bar"><i style="--p:.75"></i></div><span class="mono">Weeks 4–8</span><h3>Integrate</h3><p>Connect to real users, data and processes.</p></div>
+      <div><div class="bar"><i style="--p:1"></i></div><span class="mono">Ongoing</span><h3>Measure</h3><p>Keep what works, fix what doesn't, scale it.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap cta">
+    <h2>Start with one conversation. <span>Not a 40-page scope.</span></h2>
+    <div style="display:flex;gap:10px;flex-wrap:wrap"><a href="#" class="btn btn-o">Book a discovery call →</a><a href="#" class="btn btn-g">Request a demo</a></div>
+  </div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a href="/" class="brand"><span><span class="b">Big</span><span class="a">AI</span></span></a><p style="margin-top:14px">BigAI Pvt. Ltd.<br>Kupondole, Lalitpur, Nepal</p></div>
+    <div><span class="mono">Solutions</span><ul><li><a href="#">Enterprise AI</a></li><li><a href="#">EdTech</a></li><li><a href="#">Cloud</a></li><li><a href="#">Data</a></li></ul></div>
+    <div><span class="mono">Products</span><ul><li><a href="https://pteho.com/">Pteho</a></li><li><a href="#">Videoho</a></li><li><a href="#">BigScore AI</a></li></ul></div>
+    <div><span class="mono">Company</span><ul><li><a href="#">About</a></li><li><a href="#">Insights</a></li><li><a href="https://www.linkedin.com/company/big-ai-system-pvt-ltd/">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="legal"><span>© 2026 BigAI Pvt. Ltd.</span><a href="#">Privacy</a></div>
+</div></footer>
+</body>
+</html>

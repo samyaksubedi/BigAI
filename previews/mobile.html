@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BigAI · Mobile preview</title>
+<style>
+  body{margin:0;min-height:100vh;background:#1b1f24;color:#c9d1d9;font:14px/1.4 system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:24px 16px}
+  .bar{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap;justify-content:center}
+  .bar button{background:#2b3138;color:#e6edf3;border:1px solid #3a424b;border-radius:999px;padding:8px 14px;font:inherit;cursor:pointer}
+  .bar button[aria-pressed="true"]{background:#e6edf3;color:#111}
+  .phones{display:flex;gap:40px;flex-wrap:wrap;justify-content:center}
+  .phone{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .frame{width:390px;height:844px;border-radius:48px;border:12px solid #0b0d10;box-shadow:0 0 0 2px #3a424b,0 30px 80px rgba(0,0,0,.5);overflow:hidden;background:#fff;position:relative}
+  .frame{background:#0b0d10;padding-top:40px}
+  .frame::before{content:"";position:absolute;top:6px;left:50%;transform:translateX(-50%);width:100px;height:26px;background:#000;border-radius:20px;z-index:2;pointer-events:none}
+  iframe{width:100%;height:100%;border:0;display:block;background:#fff}
+</style>
+</head>
+<body>
+  <div class="bar" role="group" aria-label="Device size">
+    <button data-w="390" data-h="844" aria-pressed="true">iPhone 15 · 390</button>
+    <button data-w="360" data-h="780">Android · 360</button>
+    <button data-w="430" data-h="932">Pro Max · 430</button>
+  </div>
+  <div class="phones">
+    <div class="phone"><div class="frame"><iframe src="direction-a-editorial.html" title="Direction A mobile"></iframe></div><span>Home</span></div>
+    <div class="phone"><div class="frame"><iframe src="about.html" title="About page mobile"></iframe></div><span>About &amp; leadership</span></div>
+  </div>
+<script>
+document.querySelectorAll('.bar button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.bar button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.frame').forEach(f=>{f.style.width=b.dataset.w+'px';f.style.height=b.dataset.h+'px'});
+});
+document.querySelectorAll('iframe').forEach(fr=>fr.addEventListener('load',()=>{const st=fr.contentDocument.createElement('style');st.textContent='html{scrollbar-width:none}html::-webkit-scrollbar{display:none}';fr.contentDocument.head.appendChild(st)}));
+</script>
+</body>
+</html>
