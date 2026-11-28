@@ -2,6 +2,8 @@
 
 Client: **BigAI Pvt. Ltd.** (Big AI System Pvt. Ltd.), Kupondole, Lalitpur, Nepal, a BIG GROUP company
 Current site: https://www.bigaisystem.in/ · Also referenced: https://bigaisystem.com/ (linked from biggroupnepal.com)
+Live preview: https://bigai-taupe.vercel.app (Vercel, auto-deploys from `main`, noindex)
+Repo: https://github.com/samyaksubedi/BigAI
 Last updated: 2026-11-29
 
 ---
@@ -118,7 +120,7 @@ Last updated: 2026-11-29
 landing Page/
 ├── PLAN.md                          ← this file
 └── previews/
-    ├── direction-a-editorial.html   ← Home (chosen direction)
+    ├── index.html                   ← Home (chosen direction)
     ├── about.html                   ← About & Leadership
     ├── direction-b-systems.html     ← Alternative dark direction (not chosen)
     ├── mobile.html                  ← Phone-frame preview (Home + About)
@@ -131,4 +133,4 @@ landing Page/
     └── _build/                      ← templates used to generate icons + OG images
 ```
 
-Local preview: `cd previews && python -m http.server 5500` → http://127.0.0.1:5500/direction-a-editorial.html
+Local preview: `cd previews && python -m http.server 5500` → http://127.0.0.1:5500/
