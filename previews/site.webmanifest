@@ -4,8 +4,8 @@
   "description": "Practical AI, built in Nepal.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#F4F1EA",
-  "theme_color": "#F4F1EA",
+  "background_color": "#030b18",
+  "theme_color": "#030b18",
   "icons": [
     { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
