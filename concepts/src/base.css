@@ -1,0 +1,14 @@
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px;color-scheme:light}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}ul,ol{list-style:none}a{color:inherit}h1,h2,h3{font-family:var(--disp);line-height:1.06;text-wrap:balance}p{text-wrap:pretty}
+button{font:inherit;color:inherit;cursor:pointer}.wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border-radius:var(--rb);border:1.5px solid transparent;font-weight:600;font-size:16px;text-decoration:none;background:none}
+.btn.main{background:var(--acc);color:var(--accink)}.btn.main:hover{filter:brightness(.92)}.btn.alt{border-color:currentColor}
+.logo{display:inline-flex;align-items:center;gap:8px;font:700 21px/1 var(--body);text-decoration:none;letter-spacing:-.02em;min-height:44px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;color:#000;padding:10px;z-index:99}
+#mb{display:none;min-height:44px;border:0;background:none;font-weight:600;padding:0 12px}
+.stick{display:none}
+details{border-bottom:1.5px solid var(--line)}summary{cursor:pointer;font-weight:600;font-size:18px;padding:18px 32px 18px 0;list-style:none;position:relative}summary::-webkit-details-marker{display:none}summary::after{content:"+";position:absolute;right:4px;top:12px;font-size:26px;font-weight:400}details[open] summary::after{content:"\2212"}details p{padding:0 0 20px;max-width:62ch;color:var(--mute)}
+@media(max-width:860px){#mb{display:block}.stick{display:block;position:fixed;z-index:40;left:12px;right:12px;bottom:12px;transform:translateY(90px);visibility:hidden;transition:transform .25s,visibility .25s}.stick.on{transform:none;visibility:visible}.stick .btn{width:100%;box-shadow:0 8px 24px #0004}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

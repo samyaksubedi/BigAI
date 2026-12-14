@@ -1,0 +1,10 @@
+<form id="bk" class="bk" novalidate>
+<fieldset><legend>What should we talk about?</legend><div class="opts" id="bk-type">
+<label><input type="radio" name="t" value="Discovery call" checked><span>A new project or pilot</span></label>
+<label><input type="radio" name="t" value="Product demo"><span>A product demo</span></label></div></fieldset>
+<fieldset><legend>Pick a day</legend><div class="opts" id="bk-day"></div></fieldset>
+<fieldset><legend>Pick a time <small>Nepal time, 30 minutes on Google Meet</small></legend><div class="opts" id="bk-time"></div></fieldset>
+<label class="lbl" for="bk-note">Anything we should know? <small>Optional</small></label>
+<textarea id="bk-note" rows="3" maxlength="300" placeholder="We build the same branch report by hand every month."></textarea>
+<button class="btn main" type="submit">Book this time</button>
+<p class="bk-out" id="bk-out" role="status"></p></form>
